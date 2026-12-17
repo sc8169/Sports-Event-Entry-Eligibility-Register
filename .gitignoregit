@@ -1,0 +1,1 @@
+backend/.env  rm -r --cached frontend/node_modules

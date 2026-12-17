@@ -1,0 +1,91 @@
+
+/* VIDEO CARD */
+
+.video-card {
+  width: 100%;
+  background: white;
+  border: 2px solid #b6d6f4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.video-card > .card-heading {
+  background: #07529d;
+  color: white;
+  padding: 20px;
+  font-size: 29px;
+}
+
+/* VIDEO CONTAINER */
+
+.video-container {
+  width: 100%;
+  height: 380px;
+  background: #000;
+  overflow: hidden;
+}
+
+/* SPORTS VIDEO */
+
+.sports-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+
+/* VIDEO ERROR */
+
+.video-error {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: white;
+  background: #222;
+}
+
+.video-error h3 {
+  margin-bottom: 12px;
+}
+
+/* MOTIVATION VIDEO */
+
+.sports-activities {
+  background: white;
+  text-align: center;
+  padding: 23px 8px;
+}
+
+.sports-activities h2 {
+  color: #12345e;
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.sports-activities p {
+  color: #12345e;
+  font-size: 21px;
+  font-style: italic;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .video-container {
+    height: 250px;
+  }
+
+  .sports-activities h2 {
+    font-size: 23px;
+  }
+
+  .sports-activities p {
+    font-size: 17px;
+  }
+}
